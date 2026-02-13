@@ -1,4 +1,4 @@
-const DOMAIN = 'https://frontend.keepinsight.cloud';
+const DOMAIN = 'https://backend.keepinsight.cloud';
 
 const GET_TASKS_API_URL = `${DOMAIN}/get_tasks`;
 const POST_TASK_API_URL = `${DOMAIN}/post_task`;
